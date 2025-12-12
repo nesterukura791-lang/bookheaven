@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-
+scale=1.0">
+    <title>Книжковий Рай</title>
+</head>
+<body>
+    <main class="section-main">
+        <img class="section-main-logo" src="logo.png" alt="логотип">
+        <h1 class="section-main-title">Книжковий Рай</h1>
+        <h2 class="section-main-subtitle">Відкрий для себе наступну 
+чудову книгу</h2>
+        <button class="section-main-button" type="button">Дізнатися 
+більше</button>
+    </main>
+       
+    <section class="second-section">
+       <img src="library.jpeg" alt="зображення бібліотеки" 
+class="second-section-img">
+ <div class="second-section-info">
+</div>            
+</section>
+    <section class="third-section">
+       <h3 class="section-subtitle">РЕКОМЕНДОВАНІ КНИГИ</h3>
+        <h3 class="section-title">Наша колекція</h3>
+        <div class="third-section-books">
+            <div class="third-section-book">
+                <img src="book1.png" alt="книга 1" class="book-img">
+                <h4 class="book-title">Маленький принц</h4>
+                <p class="book-author">Антуан де Сент Екзюпері</p>
+                <p class="book-price">150 грн</p>
+            </div>
+        </div> 
+    </section>
+    <footer class="footer">
+      <h3 class="section-title footer-title">Приєднуйтесь до нашої спільно-
+ти</h3>
+<h3 class="section-title footer-title">Приєднуйтесь до нашої спільно-
+ти</h3>
+        <p class="footer-text"><span class="footer-text-main">Підпи-
+шіться на нашу розсилку, щоб отримувати останні новини про новинки, 
+ексклюзивні пропозиції та багато іншого.</span><br> Для запитів, будь 
+ласка, зв’яжіться з нами за номером (+380) 123-456-789</p>  
+    </footer>
+<form action="" class="footer-form">
+            <p class="form-title">Ім’я</p>
+            <input type="text" id="name" class="form-input">
+            <p class="form-title">Електронна пошта</p>
+            <input type="email" id="email" class="form-input">
+            <p class="form-title">Телефон</p>
+            <input type="tel" id="phone" class="form-input">
+            <button class="footer-button">Підписатися</button>
+        </form>
+body {
+    margin: 0;               /* обнулення зовнішніх відступів */
+    font-family: 'Roboto', sans-serif; /* шрифт Roboto */
+    color: #333;             /* колір тексту */
+    background-color: #eaeaea; /* колір фону */
+    font-size: 16px;         /* розмір тексту */
+}
+.section-main {
+    background-color: #556b2f;      /* колір фону */
+    padding-top: 40px;              /* внутрішній відступ зверху */
+    padding-bottom: 120px;          /* внутрішній відступ знизу */
+    display: flex;                  
+    flex-direction: column;         /* вирівнюємо дочірні елементи в стовпець */
+    align-items: center;            /* вирівнюємо по центру */
+}
+
+.section-main-logo {
+    width: 160px;                   /* ширина логотипу */
+}
+
+.section-main-title {
+    margin-top: 40px;               /* зовнішній відступ зверху */
+    margin-bottom: 20px;            /* зовнішній відступ знизу */
+    color: #fff;                    /* колір тексту */
+    font-family: 'Lora', serif;     /* шрифт Lora */
+    font-size: 55px;                /* розмір тексту */
+    font-weight: 700;               /* напівжирний шрифт */
+}
+
+.section-main-subtitle {
+    margin-bottom: 40px;            /* зовнішній відступ знизу */
+    color: #fff;                    /* колір тексту */
+    font-size: 22px;                /* розмір тексту */
+}
+
+.section-main-button {
+    background-color: #8fbc8f;      /* колір фону */
+    border: none;                   /* без рамки */
+    border-radius: 25px;            /* округлення */
+    color: #fff;                    /* колір тексту */
+    font-weight: 700;               /* напівжирний шрифт */
+    text-transform: uppercase;      /* всі літери великі */
+    padding: 12px 30px;             /* внутрішні відступи */
+    cursor: pointer;                /* курсор-палець при наведенні */
+}
+.second-section {
+    display: flex;
+    justify-content: space-between;   /* пропуски між елементами та межами контейнера */
+    align-items: center;              /* вирівнювання по центру по вертикалі */
+    padding: 100px 0;                 /* внутрішні відступи зверху та знизу */
+}
+
+.second-section img {
+    width: 500px;                     /* ширина зображення */
+    border: 5px solid #556b2f;        /* рамка */
+    border-radius: 20px;              /* заокруглення */
+}
+
+.second-section-info {
+    margin-left: 30px;                /* зовнішній відступ зліва */
+    max-width: 600px;                 /* максимальна ширина */
+}
+
+.section-subtitle {
+    margin-top: 0;                    /* зовнішній відступ зверху */
+    margin-bottom: 10px;              /* зовнішній відступ знизу */
+    color: #8fbc8f;                   /* колір тексту */
+    font-size: 18px;                  /* розмір тексту */
+    font-weight: 700;                 /* напівжирний шрифт */
+    text-transform: uppercase;        /* всі літери великі */
+}
+
+.section-title {
+    margin-top: 0;                    /* зовнішній відступ зверху */
+    margin-bottom: 40px;              /* зовнішній відступ знизу */
+    color: #556b2f;                   /* колір тексту */
+    font-size: 32px;                  /* розмір тексту */
+    font-weight: 700;                 /* напівжирний шрифт */
+    text-transform: capitalize;       /* перші літери кожного слова великі */
+}
+
+.second-section-text {
+    margin: 30px 0;                   /* зовнішній відступ */
+    color: #666;                      /* колір тексту */
+    font-size: 18px;                  /* розмір тексту */
+}
+
+.second-section-name {
+    color: #556b2f;                   /* колір тексту */
+    text-transform: capitalize;       /* перші літери кожного слова великі */
+}
+
+.second-section-name2 {
+    color: #8fbc8f;                   /* колір тексту */
+    font-weight: 700;                 /* напівжирний шрифт */
+    text-transform: uppercase;        /* всі літери великі */
+}
+
+</body>
+</html>
